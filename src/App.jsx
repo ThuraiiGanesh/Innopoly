@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import WardrobeDigitizer from './components/WardrobeDigitizer';
@@ -144,6 +145,9 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#f8fafc] text-slate-900 flex flex-col justify-between selection:bg-black selection:text-white pb-safe">
+      {/* Vercel Web Analytics */}
+      <Analytics />
+
       {/* Floating Action Toast Notification */}
       <Toast 
         message={toast.message} 
